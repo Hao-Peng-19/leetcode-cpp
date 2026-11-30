@@ -1,0 +1,13 @@
+# 编译产物
+run
+*.exe
+*.out
+*.o
+a.out
+
+# 编辑器
+.vscode/
+.idea/
+
+# 本地测试输入
+in.txt
